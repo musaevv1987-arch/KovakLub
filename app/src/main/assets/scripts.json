@@ -1,0 +1,27 @@
+
+{
+  "scripts": [
+    {
+      "id": "resource-001",
+      "name": "Universal Library",
+      "game": "Roblox",
+      "category": "Универсальные",
+      "author": "KOVAK LUB",
+      "description": "Каталог универсальных ресурсов и инструментов.",
+      "version": "1.0",
+      "updated": "2026-12-03",
+      "code": "-- Информационный пример\nprint('Welcome to KOVAK LUB')"
+    },
+    {
+      "id": "resource-002",
+      "name": "Studio Toolkit",
+      "game": "Roblox Studio",
+      "category": "Разработка",
+      "author": "KOVAK LUB",
+      "description": "Материалы для разработчиков Roblox.",
+      "version": "1.0",
+      "updated": "2026-12-03",
+      "code": "-- Roblox Studio resources"
+    }
+  ]
+}
